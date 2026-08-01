@@ -38,7 +38,9 @@ local function LoadModule(Name, Url)
 
         local Code = game:HttpGet(Url)
 
-        return loadstring(Code)()
+        local Module = loadstring(Code)()
+
+        return Module
 
     end)
 
@@ -51,7 +53,7 @@ local function LoadModule(Name, Url)
 
     else
 
-        warn("[ProjectDelta] Failed to load "..Name)
+        warn("[ProjectDelta] Error loading " .. Name)
         warn(Result)
 
     end
@@ -85,7 +87,7 @@ function ProjectDelta:Start()
 
     local GUI = LoadModule(
         "GUI",
-        "https://raw.githubusercontent.com/SeregaRQ/XAMAM/refs/heads/main/Scripts/GUI.lua"
+        "https://raw.githubusercontent.com/SeregaRQ/XAMAM/main/Scripts/GUI.lua"
     )
 
 

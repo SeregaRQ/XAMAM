@@ -29,7 +29,7 @@ end
 
 
 ------------------------------------------------------------
--- Загрузка файлов
+-- Загрузка модуля
 ------------------------------------------------------------
 
 local function LoadModule(Name, Url)
@@ -51,7 +51,7 @@ local function LoadModule(Name, Url)
 
     else
 
-        warn("[ProjectDelta] Error loading "..Name)
+        warn("[ProjectDelta] Failed to load "..Name)
         warn(Result)
 
     end
@@ -85,7 +85,7 @@ function ProjectDelta:Start()
 
     local GUI = LoadModule(
         "GUI",
-        "ТВОЯ_RAW_ССЫЛКА_GUI.lua"
+        "https://raw.githubusercontent.com/SeregaRQ/XAMAM/refs/heads/main/Scripts/GUI.lua"
     )
 
 
@@ -99,12 +99,13 @@ function ProjectDelta:Start()
 
     Log("ProjectDelta loaded successfully!")
 
+
 end
 
 
 
 ------------------------------------------------------------
--- Старт
+-- Запуск
 ------------------------------------------------------------
 
 ProjectDelta:Start()

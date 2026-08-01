@@ -29,7 +29,7 @@ end
 
 
 ------------------------------------------------------------
--- Загрузка модуля
+-- Загрузка модулей
 ------------------------------------------------------------
 
 local function LoadModule(Name, Url)
@@ -99,6 +99,24 @@ function ProjectDelta:Start()
 
 
 
+    --------------------------------------------------------
+    -- Functions
+    --------------------------------------------------------
+
+    local Functions = LoadModule(
+        "Functions",
+        "https://raw.githubusercontent.com/SeregaRQ/XAMAM/main/Scripts/Functions.lua"
+    )
+
+
+    if Functions then
+
+        Functions:LoadAll()
+
+    end
+
+
+
     Log("ProjectDelta loaded successfully!")
 
 
@@ -111,6 +129,7 @@ end
 ------------------------------------------------------------
 
 ProjectDelta:Start()
+
 
 
 return ProjectDelta
